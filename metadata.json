@@ -1,0 +1,6 @@
+{
+  "name": "PlayX",
+  "description": "PlayX native Android media player foundation by ZAIDI INTERACTIVE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

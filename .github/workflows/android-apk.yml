@@ -1,0 +1,57 @@
+name: PlayX Android Debug APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-debug-apk:
+    name: Build PlayX Debug APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK licenses and install Platform 35
+        run: |
+          set +o pipefail
+          yes | sdkmanager --licenses > /dev/null
+          set -o pipefail
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Set up Gradle 8.10.2
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Generate Gradle wrapper if missing
+        run: |
+          if [ ! -f "./gradlew" ] || [ ! -f "./gradle/wrapper/gradle-wrapper.jar" ]; then
+            gradle wrapper --gradle-version 8.10.2
+          fi
+          chmod +x ./gradlew
+
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug -Pplayx.enableFfmpegDecoder=false --no-daemon --stacktrace
+
+      - name: Run Unit Tests
+        run: ./gradlew testDebugUnitTest -Pplayx.enableFfmpegDecoder=false --no-daemon --stacktrace
+
+      - name: Upload PlayX Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: PlayX-Debug-APK
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

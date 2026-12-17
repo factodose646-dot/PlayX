@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlayX</string>
+    <string name="developer_name">ZAIDI INTERACTIVE</string>
+    <string name="app_tagline">Next-Gen Local Media Engine</string>
+    <string name="playback_notification_channel_name">PlayX Media Playback</string>
+    <string name="playback_notification_channel_description">Controls and status for active audio and background playback.</string>
+</resources>

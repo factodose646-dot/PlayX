@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!-- Centered within Android 12+ Splash Screen 160dp circular safe zone -->
+    <path
+        android:fillColor="#10121A"
+        android:pathData="M144,64 A80,80 0 1,1 143.9,64 Z"
+        android:strokeWidth="2.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="210"
+                android:endY="210"
+                android:startX="78"
+                android:startY="78"
+                android:type="linear">
+                <item
+                    android:color="#A855F7"
+                    android:offset="0.0" />
+                <item
+                    android:color="#22D3EE"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Play Prism Mark -->
+    <path android:pathData="M122,102 L188,144 L122,186 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="188"
+                android:endY="176"
+                android:startX="122"
+                android:startY="108"
+                android:type="linear">
+                <item
+                    android:color="#A855F7"
+                    android:offset="0.0" />
+                <item
+                    android:color="#7C3AED"
+                    android:offset="0.45" />
+                <item
+                    android:color="#06B6D4"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Kinetic X-Blade Highlight -->
+    <path android:pathData="M110,110 L124,110 L174,178 L160,178 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="174"
+                android:endY="178"
+                android:startX="110"
+                android:startY="110"
+                android:type="linear">
+                <item
+                    android:color="#22D3EE"
+                    android:offset="0.0" />
+                <item
+                    android:color="#F4F6FB"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

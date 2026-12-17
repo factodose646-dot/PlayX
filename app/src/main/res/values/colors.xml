@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Charcoal & Obsidian Surfaces -->
+    <color name="playx_obsidian">#08090D</color>
+    <color name="playx_charcoal">#10121A</color>
+    <color name="playx_surface_elevated">#171A26</color>
+    <color name="playx_surface_border">#252A3B</color>
+
+    <!-- Primary & Secondary Accents: Electric Purple & Crisp Cyan -->
+    <color name="playx_purple">#8B5CF6</color>
+    <color name="playx_purple_bright">#A855F7</color>
+    <color name="playx_purple_deep">#5B21B6</color>
+    <color name="playx_cyan">#06B6D4</color>
+    <color name="playx_cyan_bright">#22D3EE</color>
+
+    <!-- Typography & Iconography -->
+    <color name="playx_text_primary">#F4F6FB</color>
+    <color name="playx_text_secondary">#9CA3BA</color>
+    <color name="playx_splash_background">#08090D</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PlayX" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">@color/playx_obsidian</item>
+        <item name="android:windowBackground">@color/playx_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/playx_purple</item>
+        <item name="colorSecondary">@color/playx_cyan</item>
+    </style>
+
+    <style name="Theme.PlayX.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/playx_splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.PlayX</item>
+    </style>
+</resources>

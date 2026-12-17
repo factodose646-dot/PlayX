@@ -1,0 +1,23 @@
+# Node / Web preview
+node_modules/
+dist/
+coverage/
+
+# Android / Gradle build outputs
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+captures/
+
+# OS / Logs / Env
+.DS_Store
+*.log
+.env*
+!.env.example
